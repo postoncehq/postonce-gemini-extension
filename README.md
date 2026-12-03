@@ -1,8 +1,8 @@
-<p align="center"><img src=".github/cover.png" alt="PostOnce Gemini CLI extension: publish and schedule social posts to 9 platforms from Gemini CLI" width="100%"></p>
+<p align="center"><img src=".github/cover.png" alt="PostOnce Gemini CLI extension: crosspost and autopost to 9 platforms from Gemini CLI" width="100%"></p>
 
 # PostOnce for Gemini CLI
 
-The official [PostOnce](https://postonce.to?utm_source=github&utm_campaign=gemini-extension) extension for Gemini CLI. Ask Gemini to write a post and it publishes or schedules it on LinkedIn, Instagram, TikTok, YouTube, X, Threads, Bluesky, Facebook and Pinterest, with a native version for each account, all through each platform's official API. There's no scraping, no browser automation and no developer apps to set up.
+The official [PostOnce](https://postonce.to?utm_source=github&utm_campaign=gemini-extension) extension for Gemini CLI. Crosspost and autopost from Gemini: ask it to write a post and it publishes or schedules it on LinkedIn, Instagram, TikTok, YouTube, X, Threads, Bluesky, Facebook and Pinterest, with a native version for each account, all through each platform's official API. There's no scraping, no browser automation and no developer apps to set up.
 
 **[Start free for 7 days, no card →](https://postonce.to?utm_source=github&utm_campaign=gemini-extension)** · Used by 3,500+ users
 
