@@ -45,8 +45,11 @@ You need a PostOnce account with your social accounts connected. You can [try it
 | Crosspost every future post automatically | `create_workflow`: for example, each new Instagram Reel also goes to TikTok and YouTube Shorts |
 | Check what went out, per platform | `get_post` returns each destination's status and URL |
 | Change or cancel a scheduled post | `update_post`, `cancel_post` |
+| See views, likes, comments, shares and saves on TikTok, Instagram, YouTube and Facebook | `get_analytics`, `get_post_analytics` |
+| Publish an Instagram or Facebook Story | `create_post` with `platform_options: {"publish_as_story": true}` |
+| Publish a thread on X or Bluesky | `create_post`, with the remaining posts in `comments` |
 
-Platforms: LinkedIn (profiles and company pages), X, Threads, Bluesky, Facebook Pages, Instagram (Business or Creator), TikTok, YouTube and Pinterest. Not supported: Stories, reply chains and polls, first comments, analytics, reading comments, and editing posts that are already live.
+Platforms: LinkedIn (profiles and company pages), X, Threads, Bluesky, Facebook Pages, Instagram (Business or Creator), TikTok, YouTube and Pinterest. Not supported: polls, reading or answering other people's comments, automatic DMs, and editing posts that are already live.
 
 `GEMINI.md` gives Gemini the same posting rules as the [PostOnce skill](https://github.com/postoncehq/postonce-skills): pick accounts by ID, respect each platform's limits and media rules, and ask only when an account, time or setting is genuinely unclear.
 

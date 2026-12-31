@@ -1,6 +1,6 @@
 {
   "name": "postonce",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Crosspost and autopost your videos and posts to LinkedIn, Instagram, TikTok, YouTube, X, Threads, Bluesky, Facebook and Pinterest from Gemini CLI, through each platform's official API.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
